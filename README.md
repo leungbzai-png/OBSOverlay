@@ -3,6 +3,10 @@
 > 轻量级 Windows OBS 录屏提示 / 状态悬浮小工具（v0.2.1 Final Portable Edition）
 > A lightweight Windows overlay that shows OBS recording status while you record or stream.
 
+> **项目状态：已完工（2026-11-27）。** 在用版本为 v0.2.1（tag `v0.2.1`）。
+> 已知小问题：v0.2.1 设置窗口里 `Ctrl+V` 可能粘贴不进去，需要时手动输入即可。
+> 修复版 v0.2.2 冻结在 `wip/v0.2.2-paste` 分支，未实测、未合并，需要时再测。
+
 OBSOverlay 在屏幕右上角显示一个**录制不进画面**（capture-excluded）的小浮窗，当 OBS
 开始 / 停止 / 暂停 / 继续录制时闪一下状态提示，并常驻系统托盘。它通过 **OBS WebSocket**
 与 OBS Studio 通信。
